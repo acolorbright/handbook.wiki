@@ -27,6 +27,10 @@ Cloud services:
 - Heroku
 - Imgix
 
+Performance and a11y:
+- Calibre
+- Lighthouse
+
 Ops:
 - Sentry
 - updown.io
@@ -40,3 +44,4 @@ Tried and ruled out of future projects:
 - Styletron
 - Angular
 - Grunt
+- Lektor
