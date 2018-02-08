@@ -5,6 +5,7 @@
 * If the PR is not immediately ready for review, add `[WIP]` to the start of the name
 * Use review apps where it makes sense for the project
 * When the PR is ready for review, request a review from a team member
+* The PR must pass CI and code review
 * The reviewer should review the PR and either approve or request changes via comments
 * Developer should make the requested changes (or discuss), then notify the reviewer that the PR has been updated
 * Once the reviewer has approved the PR, it is up to the developer to merge the PR.
