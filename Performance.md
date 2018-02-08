@@ -1,0 +1,4 @@
+- Use Imgix or similar to size images responsively
+- Load fonts by inlining a subset, loading full fonts later
+- Inline critical CSS, load full stylesheet async
+- Measure with Lighthouse, WebpageTest, Calibre
