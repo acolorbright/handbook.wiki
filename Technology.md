@@ -1,24 +1,26 @@
-We can be reasonably flexible with tooling, but our go-tos are:
+We can be reasonably flexible with the technology we use for each project, but our go-tos are:
 
 JavaScript:
 - npm5.x
+- ES6
+- Babel
 - Node
 - Webpack
 - React
 - Redux
-- eslint
+- ESLint
 
 Python:
 - Python3
 - Django
 - Wagtail
-- flake8
+- Flake8
 
 Cloud functions:
 - Lambda
 - Serverless or Chalice
 - Firebase
-- Graphcool
+- Graphcool/Prisma
 
 Cloud services:
 - Cloudfront
