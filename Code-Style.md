@@ -59,4 +59,6 @@ Many common code editors may be integrated with linters to make identifying and 
 ...
 
 ### VS Code
-...
+- [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- [Flake8 Linting](https://code.visualstudio.com/docs/python/linting#_flake8)
