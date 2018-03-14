@@ -56,7 +56,14 @@ Many common code editors may be integrated with linters to make identifying and 
 - [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8)
 
 ### Vim
-...
+- [EditorConfig Vim Plugin](https://github.com/editorconfig/editorconfig-vim)
+- [ALE (Asynchronous Lint Engine)](https://github.com/w0rp/ale)  
+  In order to use Flake8 with Python3 code the following needs to be added to _~/.vimrc_:
+  
+  ```vim
+  let g:ale_python_flake8_executable = 'python3'
+  let g:ale_python_flake8_options = '-m flake8'
+  ```
 
 ### VS Code
 - [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
