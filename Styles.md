@@ -10,7 +10,15 @@ We have tried a few CSS-in-JS solutions, with the following results.
 
 ### Styletron
 
-...
+- pros:
+    - dead css elimination
+- cons:
+    - having to use `context` and `injectStyle()` everywhere is slightly annoying and clutters the code
+    - harder to debug, because class names are not human-readable
+    - hot-reloading fucks up all styles, so that a hard page reload is necessary most of the time
+    - harder to write media queries: queries must not overlap!
+    - only supports simple selectors
+        - which is good I guess, because it keeps things simple (but sometimes more complex selectors are just handy to have)
 
 
 ###
