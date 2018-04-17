@@ -8,6 +8,7 @@
     - [Internal tools](https://github.com/acolorbright/handbook/wiki/Code-Style#internal-tools)
     - [Code editor plugins](https://github.com/acolorbright/handbook/wiki/Code-Style#code-editor-plugins)
 1. [JavaScript Projects](https://github.com/acolorbright/handbook/wiki/JavaScript-Projects)
+1. [Styles](https://github.com/acolorbright/handbook/wiki/Styles)
 1. [Configuration](https://github.com/acolorbright/handbook/wiki/Configuration)
 1. [Continuous Integration](https://github.com/acolorbright/handbook/wiki/Continuous-Integration)
 1. [Performance](https://github.com/acolorbright/handbook/wiki/Performance)
