@@ -1,3 +1,5 @@
+See the [css](https://github.com/acolorbright/css) repository for more detailed information on our styling guidelines, and linting rules for SCSS.
+
 ## History
 We have used [SCSS](https://sass-lang.com/) structured according to the [ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528) methodology but are exploring various forms of [CSS-in-JS](#css-in-js) as well.
 
