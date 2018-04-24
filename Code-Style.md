@@ -40,6 +40,8 @@ See the README of each project for instructions on installing peer dependencies.
 ## Code editor plugins
 Many common code editors may be integrated with linters to make identifying and fixing linting issues during development faster and easier. We recommend installing the appropriate plugins for your editor of choice.
 
+For linters which provide a `fix` option to fix simple errors automatically (such as ESLint), we recommend turning on the option to “fix errors on save”, if available in the plugin.
+
 ### Atom
 - [EditorConfig](https://atom.io/packages/editorconfig)
 - [linter](https://atom.io/packages/linter)
