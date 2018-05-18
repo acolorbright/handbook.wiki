@@ -9,3 +9,4 @@
 * The reviewer should review the PR and either approve or request changes via comments. The reviewer should not update the PR directly themselves.
 * Developer should make any requested changes (or discuss), then notify the reviewer that the PR has been updated so that they can review the updates.
 * Once the reviewer has approved the PR, it is up to the developer to merge the PR.
+* You might like to read more about how we approach automated [Testing](https://github.com/acolorbright/handbook/wiki/Tests).
