@@ -47,3 +47,4 @@ Tried and ruled out of future projects:
 - Angular
 - Grunt
 - Lektor
+- Yarn
