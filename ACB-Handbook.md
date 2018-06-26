@@ -12,3 +12,5 @@
 1. [Configuration](https://github.com/acolorbright/handbook/wiki/Configuration)
 1. [Continuous Integration](https://github.com/acolorbright/handbook/wiki/Continuous-Integration)
 1. [Performance](https://github.com/acolorbright/handbook/wiki/Performance)
+1. [Tests](https://github.com/acolorbright/handbook/wiki/Tests)
+1. [Typography](https://github.com/acolorbright/handbook/wiki/Typography)
