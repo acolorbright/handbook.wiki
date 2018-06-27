@@ -4,9 +4,9 @@ Writing tests is not mandatory at ACB but encouraged where it makes sense. In ge
 The following tooling is industry standard and proven to work well:
 
 Javascript:
-- Jest or Mocha.
-- Enzyme for various helpful component rendering tools.
-- Should, Tape or Jest for assertions.
+- [Jest](https://github.com/facebook/jest) or [Mocha](https://github.com/mochajs/mocha).
+- [Enzyme](https://github.com/airbnb/enzyme) for various helpful component rendering tools.
+- [Should](https://github.com/shouldjs/should.js), [Tape](https://github.com/substack/tape) or [Jest](https://github.com/facebook/jest) for assertions.
 
 ### Testing of React Components:
 What makes sense to test? (the following is summarized from [here](https://daveceddia.com/what-to-test-in-react-app/))
