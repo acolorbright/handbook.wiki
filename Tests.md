@@ -52,3 +52,8 @@ make sure they all work correctly.
 In general the most value with the lowest effort here is to unit test Reducers and Actions, making sure that state changes happen as they should and you've accounted for all cases. Due to the nature of Redux's design it is fairly simple to test synchronous state changes, the Redux Devtools extension for chrome and firefox can help in providing the necessary boilerplate for writing tests.
 
 The Redux [docs](https://redux.js.org/recipes/writing-tests) provide an excellent starting point for instructions on writing unit tests.
+
+### General Tips:
+- Unit testing of any kind of 'utility functions' is often a low hanging fruit since these are isolated and abstract some business logic that is probably worth verifying.
+- For anything 'impure', time/date, external API calls, random numbers use mocks.
+- A good rule of thumb is to identify any pieces of logic scattered around your code and abstract them into functions with explicit dependencies and unit test these in isolation.
