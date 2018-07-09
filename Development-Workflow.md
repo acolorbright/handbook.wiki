@@ -1,7 +1,7 @@
 * Production branch is `master`, with branch protection on
 * When starting on an issue, assign it to yourself if it is not already assigned to you. Then create a branch from `master` with name starting with issue number, e.g. `402-search`
 * Push work to same branch on origin
-* Open a pull request against `master`. Include "Closes #[issue number]" in the description to link the PR to the issue.
+* Open a pull request against `master`. [Include "Closes #[issue number]" in the description to link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
 * If the PR is not immediately ready for review, add `[WIP]` to the start of the name
 * Use review apps where it makes sense for the project
 * When the PR is ready for review, request a review from a team member
