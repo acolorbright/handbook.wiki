@@ -57,3 +57,4 @@ The Redux [docs](https://redux.js.org/recipes/writing-tests) provide an excellen
 - Unit testing of any kind of 'utility functions' is often a low hanging fruit since these are isolated and abstract some business logic that is probably worth verifying.
 - For anything 'impure', time/date, external API calls, random numbers use mocks.
 - A good rule of thumb is to identify any pieces of logic scattered around your code and abstract them into functions with explicit dependencies and unit test these in isolation.
+- [Write tests. Not too many. Mostly integration.](https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c)
