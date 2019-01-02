@@ -57,6 +57,20 @@ For linters which provide a `fix` option to fix simple errors automatically (suc
 - [SublimeLinter-eslint](https://github.com/SublimeLinter/SublimeLinter-eslint)
 - [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8)
 
+to run `eslint --fix` on the current file (and with the correct `node` version), use https://github.com/markbirbeck/sublime-text-shell-command with this custom command:
+
+```
+{
+    "caption": "eslint-fix",
+    "command": "shell_command",
+    "args": {
+        "command": "export NVM_DIR=\"$HOME/.nvm\"; source /usr/local/opt/nvm/nvm.sh ; npx eslint --fix ${file}",
+        "refresh": true,
+        "wait_for_completion": true,
+    }
+}
+```
+
 ### Vim
 - [EditorConfig Vim Plugin](https://github.com/editorconfig/editorconfig-vim)
 - [ALE (Asynchronous Lint Engine)](https://github.com/w0rp/ale)
