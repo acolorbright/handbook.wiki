@@ -14,3 +14,4 @@
 1. [Performance](https://github.com/acolorbright/handbook/wiki/Performance)
 1. [Tests](https://github.com/acolorbright/handbook/wiki/Tests)
 1. [Typography](https://github.com/acolorbright/handbook/wiki/Typography)
+1. [Resources](https://github.com/acolorbright/handbook/wiki/Resources)
