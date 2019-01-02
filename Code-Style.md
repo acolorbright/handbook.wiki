@@ -57,7 +57,7 @@ For linters which provide a `fix` option to fix simple errors automatically (suc
 - [SublimeLinter-eslint](https://github.com/SublimeLinter/SublimeLinter-eslint)
 - [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8)
 
-to run `eslint --fix` on the current file (and with the correct `node` version), use https://github.com/markbirbeck/sublime-text-shell-command with this custom command:
+to run `eslint --fix` on the current file (and with the correct `node` version), use [ShellCommand](https://github.com/markbirbeck/sublime-text-shell-command) with this custom command:
 
 ```
 {
