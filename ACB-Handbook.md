@@ -1,17 +1,17 @@
 ## Table of Contents
 
-1. [Technology](https://github.com/acolorbright/handbook/wiki/Technology)
-1. [Development Workflow](https://github.com/acolorbright/handbook/wiki/Development-Workflow)
-1. [Code Style](https://github.com/acolorbright/handbook/wiki/Code-Style)
-    - [Rationale](https://github.com/acolorbright/handbook/wiki/Code-Style#rationale)
-    - [External tools](https://github.com/acolorbright/handbook/wiki/Code-Style#external-tools)
-    - [Internal tools](https://github.com/acolorbright/handbook/wiki/Code-Style#internal-tools)
-    - [Code editor plugins](https://github.com/acolorbright/handbook/wiki/Code-Style#code-editor-plugins)
-1. [JavaScript Projects](https://github.com/acolorbright/handbook/wiki/JavaScript-Projects)
-1. [Styles](https://github.com/acolorbright/handbook/wiki/Styles)
-1. [Configuration](https://github.com/acolorbright/handbook/wiki/Configuration)
-1. [Continuous Integration](https://github.com/acolorbright/handbook/wiki/Continuous-Integration)
-1. [Performance](https://github.com/acolorbright/handbook/wiki/Performance)
-1. [Tests](https://github.com/acolorbright/handbook/wiki/Tests)
-1. [Typography](https://github.com/acolorbright/handbook/wiki/Typography)
-1. [Resources](https://github.com/acolorbright/handbook/wiki/Resources)
+1. [[Technology]]
+1. [[Development-Workflow]]
+1. [[Code-Style]]
+    - [[Rationale|Code-Style#rationale]]
+    - [[External Tools|Code-Style#external-tools]]
+    - [[Internal Tools|Code-Style#internal-tools]]
+    - [[Editor Plugins|Code-Style#code-editor-plugins]]
+1. [[JavaScript-Projects]]
+1. [[Styles]]
+1. [[Configuration]]
+1. [[Continuous-Integration]]
+1. [[Performance]]
+1. [[Tests]]
+1. [[Typography]]
+1. [[Resources]]
