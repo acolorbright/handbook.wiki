@@ -1,12 +1,25 @@
-* Production branch is `master`, with branch protection on
-* When starting on an issue, assign it to yourself if it is not already assigned to you. Then create a branch from `master` with name starting with issue number, e.g. `402-search`
-* Push work to same branch on origin
-* Open a pull request against `master`. [Include "Closes #[issue number]" in the description to link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
-* If the PR is not immediately ready for review, add `[WIP]` to the start of the name
-* Use [Heroku review apps](https://devcenter.heroku.com/articles/github-integration-review-apps) where it makes sense for the project
-* When the PR is ready for review, request a review from a team member
-* The PR must pass [[Continuous-Integration]] and code review
-* The reviewer should review the PR and either approve or request changes via comments. The reviewer should not update the PR directly themselves.
-* Developer should make any requested changes (or discuss), then notify the reviewer that the PR has been updated so that they can review the updates.
-* Once the reviewer has approved the PR, it is up to the developer to merge the PR.
-* You might like to read more about how we approach automated [Testing](https://github.com/acolorbright/handbook/wiki/Tests).
+## Step 1: Working on issues
+- [ ] Pick an available issue according to priority and assign it to yourself. 
+- [ ] Move the issue into the appropriate column (e.g. "In Progress") on the project board to make clear that it is being currently worked on.
+- [ ] Locally, ensure `master` is up-to-date and then create a new branch off it beginning with the issue number and then keywords related to the issue separated by dashes, e.g. `git checkout -b 402-search`
+- [ ] Make commits locally. Keep the branch up-to-date with `master` either by periodically merging (`git merge master`) or rebasing (`git rebase master`). Rebasing is preferred, as it limits the noise created by merge commits, but not required.
+- [ ] If appropriate, make any corresponding updates to the documentation in the README.
+- [ ] Push your commits to the same branch on the origin remote, e.g. `git push origin 402-search`
+- [ ] Create a pull request from your branch against `master`. Include "Closes #[issue number]" in the description to [link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
+- [ ] If the PR is not immediately ready for review, add `[WIP]` to the start of the name. Otherwise, request a review from a team member and move the issue into the next column to show that it is awaiting QA.
+
+## Step 2: Code review
+- [ ] Verify that [[continuous integration|Continuous-Integration]] passes.
+- [ ] Verify that the [deploy preview / review app](https://devcenter.heroku.com/articles/github-integration-review-apps) builds and runs.
+- [ ] Verify that the changes address the issue, whether fixing a bug or providing an enhancement.
+- [ ] Verify that the changes don't break existing functionality (this is more difficult and part of why [[tests|Tests]] are important).
+- [ ] Examine the code for readability, understandability, accuracy and efficiency.
+- [ ] Comment on areas for improvement (or praise solutions) at their location in the code. **Do not update the PR directly.**
+- [ ] Give a final review either as Approve (if approved for merging) or as Comment (if not yet approved).
+
+## Step 3: Response to code review and merging changes
+- [ ] Address or discuss any requests for clarification or changes.
+- [ ] Notify the reviewer that the PR has been updated.
+- [ ] Wait for another review.
+- [ ] Once approved, merge the PR.
+- [ ] If appropriate, make any corresponding updates to the documentation in the project wiki.
