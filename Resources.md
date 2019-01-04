@@ -14,3 +14,11 @@
 
 ## Generators
 - [The basics of ES6 Generators](https://davidwalsh.name/es6-generators)
+
+## CSS Methodologies
+- Jonathan Snook's [SMACSS](https://smacss.com/)
+- Nicole Sullivan's [OOCSS wiki](https://github.com/stubbornella/oocss/wiki)
+- Smashing Magazine's [Introduction to OOCSS](http://www.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/)
+- CSS Tricks' [BEM 101](https://css-tricks.com/bem-101/)
+- Harry Roberts' [introduction to BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
+- Harry Roberts' [More Transparent UI Code with Namespaces](https://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/)
