@@ -1,9 +1,9 @@
 Each project is different, but there are a few tools that are almost ubiquitous across our projects and worthwhile setting up early.
 
 ## Tools
-- [ ] Create an account on [GitHub](https://github.com/join)
+- [ ] Create an account on [GitHub](https://github.com/join) or [add your ACB email address](https://github.com/settings/emails) to your existing account
 - [ ] Install or update [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-- [ ] Configure name and email address for Git:<br/>`$ git config --global user.name "Jane Doe"`<br/>`$ git config --global user.email janedoe@example.com`
+- [ ] Configure name and email address for Git:<br/>`$ git config --global user.name "Jane Doe"`<br/>`$ git config --global user.email jane@acolorbright.com`
 - [ ] Download and install the latest LTS version of [Node.js](https://nodejs.org/en/download/) (includes npm)
 - [ ] Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) and follow the instructions to log in (requires a [Heroku account](https://signup.heroku.com/))
 - [ ] Install Docker for [Mac](https://docs.docker.com/docker-for-mac/install/) or [Windows](https://docs.docker.com/docker-for-windows/install/) (requires a [Docker Hub account](https://hub.docker.com/signup))
