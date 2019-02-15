@@ -1,6 +1,6 @@
 Technology
 * [[Development Environment]]
-
+* [JAMstack](https://jamstack.org/)
 
 ***
 
