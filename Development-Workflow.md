@@ -2,7 +2,7 @@
 - [ ] Pick an available issue according to priority and assign it to yourself. 
 - [ ] Move the issue into the appropriate column (e.g. "In Progress") on the project board to make clear that it is being currently worked on.
 - [ ] Locally, ensure `master` is up-to-date and then create a new branch off it beginning with the issue number and then keywords related to the issue separated by dashes, e.g. `git checkout -b 402-search`
-- [ ] Make commits locally. Keep the branch up-to-date with `master` either by periodically merging (`git merge master`) or rebasing (`git rebase master`). Rebasing is preferred, as it limits the noise created by merge commits, but not required.
+- [ ] Make commits locally. Keep the branch up-to-date with `master` either by periodically merging (`git merge master`) or rebasing (`git rebase master`). [[Rebasing|Rebasing-Guide]] is preferred, as it limits the noise created by merge commits, but not required.
 - [ ] If appropriate, make any corresponding updates to the documentation in the README.
 - [ ] Push your commits to the same branch on the origin remote, e.g. `git push origin 402-search`
 - [ ] Create a pull request from your branch against `master`. Include "Closes #[issue number]" in the description to [link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
