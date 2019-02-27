@@ -4,7 +4,6 @@ In the terminal, navigate to your project directory. Then execute the following,
 git checkout master
 git pull origin master
 git checkout [your-branch]
-git pull origin [your-branch]
 git rebase master
 git push origin [your-branch] --force-with-lease
 ```
