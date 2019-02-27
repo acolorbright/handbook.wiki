@@ -28,4 +28,9 @@ Here Git will go into interactive mode (this is the `-i` flag) and will show you
 
 Finally: `git push origin your-branch --force-with-lease`
 
+### Conflicts with package-lock.json
+Merge conflicts with `package-lock.json` can interrupt the rebasing flow and force you to resolve the conflicts before continuing the rebase. npm CLI engineer Kat Marchán has written a handy tool called [`npm-merge-driver`](https://www.npmjs.com/package/npm-merge-driver) that can resolve these conflicts automatically. Install locally to your project with `npx npm-merge-driver install`.
+
+***
+
 **Reference**: https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
