@@ -10,7 +10,7 @@ git push origin [your-branch] --force-with-lease
 ```
 
 ### Autosquash rebasing flow
-This is the technique to use when you want to edit a commit that isn't the previous commit (in which case you could just use `git commit --amend)`.
+This is the technique to use when you want to edit a commit that isn't the previous commit (in which case you could still use `git commit --amend)`.
 
 You need to use a different technique when making the commit before you can do the rebase.
 1. Make your changes and stage as usual.
