@@ -86,3 +86,6 @@ let g:ale_python_flake8_options = '-m flake8'
 - [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Flake8 Linting](https://code.visualstudio.com/docs/python/linting#_flake8)
+
+For ESLint plugin it is super handy to check `Auto Fix on Save` in Settings.
+Or in JSON notation: `"eslint.autoFixOnSave": true`
