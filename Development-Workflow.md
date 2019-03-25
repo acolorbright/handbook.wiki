@@ -12,7 +12,7 @@
 ## Step 2: Code review
 - [ ] Verify that [[continuous integration|Continuous-Integration]] passes.
 - [ ] Verify that the [deploy preview / review app](https://devcenter.heroku.com/articles/github-integration-review-apps) builds and runs.
-- [ ] Verify that the changes address the issue, whether fixing a bug or providing an enhancement.
+- [ ] Verify that the changes address everything described in the issue, whether fixing a bug or providing an enhancement.
 - [ ] Verify that the changes don't break existing functionality (this is more difficult and part of why [[tests|Tests]] are important).
 - [ ] Examine the code for readability, understandability, accuracy and efficiency.
 - [ ] Comment on areas for improvement (or praise solutions) at their location in the code. **Do not update the PR directly.**
