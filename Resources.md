@@ -25,3 +25,6 @@
 - Harry Roberts' [introduction to BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
 - Harry Roberts' [More Transparent UI Code with Namespaces](https://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/)
 - Harry Roberts' [ITCSS (Inverted Triangle CSS)](https://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528)
+
+## JSON Web Tokens
+- [For working with json web tokens](https://jwt.io/)
