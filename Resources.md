@@ -27,4 +27,4 @@
 - Harry Roberts' [ITCSS (Inverted Triangle CSS)](https://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528)
 
 ## JSON Web Tokens
-- [For working with json web tokens](https://jwt.io/)
+- [For working with JSON web tokens](https://jwt.io/)
