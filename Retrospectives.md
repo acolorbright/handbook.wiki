@@ -19,7 +19,7 @@ Good resources to find retrospective techniques are:
 
 * [Fun Retrospectives](http://www.funretrospectives.com/)
 * [Retromat](https://retromat.org/en)
-* [Retrospectives Workout](http://www.lulu.com/shop/francesco-attanasio/retrospectives-workout/ebook/product-22606494.html)(eBook)
+* [Retrospectives Workout](http://www.lulu.com/shop/francesco-attanasio/retrospectives-workout/ebook/product-22606494.html) (eBook)
 * [Agile Retrospectives: Making Good Teams Great](https://agile.2ia.net/Agile%20Retrospectives.pdf) (Book, eBook)
 
 ### Retrospective facilitator
