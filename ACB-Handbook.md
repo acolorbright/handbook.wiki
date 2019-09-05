@@ -1,13 +1,13 @@
 ## Table of Contents
 
 1. [[Technology]]
-1. [[Development-Workflow]]
-1. [[Code-Style]]
+1. [[Development Workflow|Development-Workflow]]
+1. [[Code Style|Code-Style]]
     - [[Rationale|Code-Style#rationale]]
     - [[External Tools|Code-Style#external-tools]]
     - [[Internal Tools|Code-Style#internal-tools]]
     - [[Editor Plugins|Code-Style#code-editor-plugins]]
-1. [[JavaScript-Projects]]
+1. [[JavaScript Projects|JavaScript-Projects]]
 1. [[Styles]]
 1. [[Configuration]]
 1. [[Continuous Integration|Continuous-Integration]]
