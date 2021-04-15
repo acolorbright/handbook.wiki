@@ -12,6 +12,7 @@
 - [ ] If the PR is not immediately ready for review, add `[WIP]` to the start of the name. Otherwise, request a review from a team member using GitHub's "Reviewer" column and move the issue into the QA column to show that it is awaiting QA.
 
 ## Step 2: Code review
+- [ ] Bear in mind The [10 Commandments of Navigating Code Reviews](https://techbeacon.com/app-dev-testing/10-commandments-navigating-code-reviews).
 - [ ] Verify that continuous integration passes.
 - [ ] Verify that the deploy preview / review app builds and runs.
 - [ ] Verify that the changes address everything described in the issue, whether fixing a bug or providing an enhancement.
