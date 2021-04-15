@@ -8,8 +8,8 @@
 - [ ] If appropriate, make any corresponding updates to the documentation in the README.
 - [ ] Push your commits to the same branch on the origin remote, e.g. `git push origin 402-search`
 - [ ] Ensure that your code addresses everything required to consider the issue “done”.
-- [ ] Create a pull request from your branch against `master`. Include "Closes #[issue number]" in the description to [link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
-- [ ] If the PR is not immediately ready for review, add `[WIP]` to the start of the name. Otherwise, request a review from a team member using GitHub's "Request a review" feature and move the issue into the next column to show that it is awaiting QA.
+- [ ] Create a pull request from your branch against `main`. Include "Closes #[issue number]" in the description to [link the PR to the issue](https://help.github.com/articles/closing-issues-using-keywords/).
+- [ ] If the PR is not immediately ready for review, add `[WIP]` to the start of the name. Otherwise, request a review from a team member using GitHub's "Reviewer" column and move the issue into the QA column to show that it is awaiting QA.
 
 ## Step 2: Code review
 - [ ] Verify that continuous integration passes.
