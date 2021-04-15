@@ -19,7 +19,7 @@
 - [ ] Verify that the changes don't break existing functionality (this is more difficult and part of why tests are important).
 - [ ] Examine the code for readability, understandability, accuracy and efficiency.
 - [ ] Comment on areas for improvement (or praise solutions) at their location in the code. **Do not update the PR directly.**
-- [ ] Give a final review either as Approve (if approved for merging) or as Comment (if not yet approved).
+- [ ] Give a final review either as Approve (if approved for merging) or as Request for Changes (if there are blocking issues) or as Comment (if not yet approved).
 
 ## Step 3: Response to code review and merging changes
 - [ ] Address or discuss any requests for clarification or changes.
