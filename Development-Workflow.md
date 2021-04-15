@@ -22,6 +22,7 @@
 - [ ] Give a final review either as Approve (if approved for merging) or as Request for Changes (if there are blocking issues) or as Comment (if not yet approved).
 
 ## Step 3: Response to code review and merging changes
+- [ ] Bear in mind The [10 Commandments of Navigating Code Reviews](https://techbeacon.com/app-dev-testing/10-commandments-navigating-code-reviews).
 - [ ] Address or discuss any requests for clarification or changes.
 - [ ] Notify the reviewer that the PR has been updated.
 - [ ] Wait for another review.
